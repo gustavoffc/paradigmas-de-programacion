@@ -1,0 +1,2 @@
+*.st linguist-language=Smalltalk
+*.hs linguist-language=Haskell
